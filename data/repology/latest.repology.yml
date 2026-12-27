@@ -68,6 +68,17 @@
     - gaetan@glepage.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: tuisky
+  visiblename: tuisky
+  version: 0.2.2
+  origversion: null
+  status: newest
+  summary: TUI client for bluesky
+  maintainers:
+    - gaetan@glepage.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: tuisky
   visiblename: tuisky
@@ -91,3 +102,15 @@
     - ports@openbsd.org
   categories:
     - net
+- repo: vaur
+  srcname: tuisky
+  binname: tuisky
+  visiblename: tuisky
+  version: 0.2.2
+  origversion: 0.2.2-1
+  status: newest
+  summary: A TUI client for Bluesky
+  maintainers:
+    - orhun@aur
+  licenses:
+    - MIT
